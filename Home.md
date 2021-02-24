@@ -11,3 +11,7 @@ we have 24 invaders. These aliens heavily shell the ground. When the player shoo
 **Sources**
 
 [Java Space Invaders](https://zetcode.com/javagames/spaceinvaders/) 
+
+Available under 2-Clause BSD License 
+
+https://opensource.org/licenses/BSD-2-Clause
