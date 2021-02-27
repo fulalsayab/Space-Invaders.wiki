@@ -14,4 +14,9 @@ we have 24 invaders. These aliens heavily shell the ground. When the player shoo
 
 Available under 2-Clause BSD License 
 
+**Author**
+
+Ful AL Sayab
+
+
 https://opensource.org/licenses/BSD-2-Clause
